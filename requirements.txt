@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+scikit-learn>=1.3
+scipy
+streamlit>=1.40
+pymorphy3
+openpyxl
+# Необязательно, но сильно повышает качество на новых формулировках (скачает модель ~470 МБ при первом запуске):
+# sentence-transformers
+qrcode[pil]

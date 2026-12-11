@@ -1,0 +1,16 @@
+# Тема UniPulse: тёмно-синий + бирюзовый «пульс». Подробнее о стилях — unipulse/ui.py
+[theme]
+base = "light"
+primaryColor = "#0B2545"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+borderColor = "#E3E8EF"
+baseRadius = "10px"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
